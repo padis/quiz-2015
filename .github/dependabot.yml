@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+      day: wednesday
+      time: "00:41"
+      timezone: Etc/UTC
     groups:
       security-updates:
         applies-to: security-updates
