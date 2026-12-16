@@ -5,7 +5,7 @@ updates:
     schedule:
       interval: weekly
       day: wednesday
-      time: "00:41"
+      time: "00:45"
       timezone: Etc/UTC
     groups:
       security-updates:
