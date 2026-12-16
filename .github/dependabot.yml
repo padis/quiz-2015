@@ -5,7 +5,7 @@ updates:
     schedule:
       interval: weekly
       day: wednesday
-      time: "01:45"
+      time: "01:53"
       timezone: Europe/Madrid
     groups:
       security-updates:
