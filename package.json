@@ -6,7 +6,8 @@
     "start": "node ./bin/www"
   },
   "engines": {
-    "node": "0.10.x"
+    "node": "0.10.x",
+    "npm" : "3.23.6"
   },
   "devDependencies": {
     "sqlite3": "^3.0.9"
