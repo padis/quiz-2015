@@ -1,14 +1,13 @@
 version: 2
+
 updates:
   - package-ecosystem: npm
     directory: "/"
     schedule:
       interval: weekly
-      day: wednesday
-      time: "01:53"
-      timezone: Europe/Madrid
-    groups:
-      security-updates:
-        applies-to: security-updates
-        patterns:
-          - "*"
+    open-pull-requests-limit: 10
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
